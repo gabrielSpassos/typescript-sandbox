@@ -60,7 +60,7 @@ Send an email via `POST /send-email`:
 curl -X POST http://localhost:3000/send-email \
   -H "Content-Type: application/json" \
   -d '{
-    "to": "your-email@example.com",
+    "to": "gabrielsantos45725@gmail.com",
     "subject": "Hello from TypeScript POC",
     "text": "This email was sent using Resend and Express!"
   }'
