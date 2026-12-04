@@ -33,9 +33,30 @@ export function buildSecretSantaEmail(assignment: DrawAssignment): SendEmailInpu
   const { giver, receiver } = assignment;
   return {
     to: giver.email,
-    subject: 'Resultado do Amigo Secreto',
-    text: `Olá ${giver.name},\n\nO seu amigo secreto é: ${receiver.name}.\n\nMantenha em segredo!`,
-    html: `<p>Olá <strong>${escapeHtml(giver.name)}</strong>,</p><p>O seu amigo secreto é: <strong>${escapeHtml(receiver.name)}</strong>.</p><p>Mantenha em segredo!</p>`,
+    subject: 'Amigo Secreto Familia Passos',
+    text: [
+      `Olá, ${giver.name}!`,
+      '',
+      'Os tambores rufaram e o sorteio do Amigo Secreto da Família Passos está oficializado!',
+      '',
+      `🎁 Seu amigo secreto é: >>> ${receiver.name} <<<`,
+      '',
+      'Agora é missão secreta: guarde esse nome a sete chaves e não deixe escapar nem uma pista!',
+      '',
+      'Lembrete: o limite do presente é de R$ 100,00 — mas lembre-se que o mais importante é a companhia de estarmos juntos!',
+    ].join('\n'),
+    html: [
+      '<div style="font-family: Arial, sans-serif; color: #1f2937; line-height: 1.6; max-width: 520px;">',
+      `  <p>Olá, <strong>${escapeHtml(giver.name)}</strong>!</p>`,
+      '  <p>Os tambores rufaram e o sorteio do <strong>Amigo Secreto da Família Passos</strong> está oficializado!</p>',
+      '  <div style="margin: 20px 0; padding: 16px 20px; background-color: #fef2f2; border: 2px dashed #dc2626; border-radius: 10px; text-align: center;">',
+      '    <div style="font-size: 14px; color: #7f1d1d; margin-bottom: 6px;">🎁 Seu amigo secreto é:</div>',
+      `    <div style="font-size: 26px; font-weight: bold; color: #b91c1c; letter-spacing: 0.5px;">${escapeHtml(receiver.name)}</div>`,
+      '  </div>',
+      '  <p>Agora é missão secreta: guarde esse nome a sete chaves e não deixe escapar nem uma pista!</p>',
+      '  <p><strong>Lembrete:</strong> o limite do presente é de <strong>R$ 100,00</strong> — mas o que realmente importa é a nossa companhia e estarmos juntos!</p>',
+      '</div>',
+    ].join('\n'),
   };
 }
 
