@@ -33,9 +33,9 @@ export function buildSecretSantaEmail(assignment: DrawAssignment): SendEmailInpu
   const { giver, receiver } = assignment;
   return {
     to: giver.email,
-    subject: 'Your Secret Santa Draw Result',
-    text: `Hello ${giver.name},\n\nYour Secret Santa match is: ${receiver.name}.\n\nKeep it a secret!`,
-    html: `<p>Hello <strong>${escapeHtml(giver.name)}</strong>,</p><p>Your Secret Santa match is: <strong>${escapeHtml(receiver.name)}</strong>.</p><p>Keep it a secret!</p>`,
+    subject: 'Resultado do Amigo Secreto',
+    text: `Olá ${giver.name},\n\nO seu amigo secreto é: ${receiver.name}.\n\nMantenha em segredo!`,
+    html: `<p>Olá <strong>${escapeHtml(giver.name)}</strong>,</p><p>O seu amigo secreto é: <strong>${escapeHtml(receiver.name)}</strong>.</p><p>Mantenha em segredo!</p>`,
   };
 }
 

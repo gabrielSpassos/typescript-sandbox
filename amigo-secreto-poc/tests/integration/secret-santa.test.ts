@@ -16,7 +16,7 @@ const PARTICIPANTS_MAP: Record<string, string> = {
   Fiona: 'fiona@example.com',
 };
 
-const MATCH_TEXT_REGEX = /Your Secret Santa match is:\s*(.+)\./;
+const MATCH_TEXT_REGEX = /O seu amigo secreto é:\s*(.+)\./;
 const DRY_LOG_REGEX = /^(.+) \(([^)]+)\) -> (.+) \(([^)]+)\)$/;
 
 function assertCompleteBijection(
