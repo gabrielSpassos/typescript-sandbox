@@ -1,0 +1,35 @@
+{
+  "name": "amigo-secreto-poc",
+  "version": "1.0.0",
+  "description": "TypeScript POC for random Secret Santa draw and email notification via Resend API with dry-mode support",
+  "type": "module",
+  "main": "dist/scripts/draw.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "tsx --test tests/unit/*.test.ts",
+    "test:integration": "tsx --test tests/integration/*.test.ts",
+    "test": "npm run test:unit && npm run test:integration",
+    "draw": "tsx src/scripts/draw.ts",
+    "start": "tsx src/scripts/draw.ts"
+  },
+  "keywords": [
+    "typescript",
+    "secret-santa",
+    "email",
+    "resend",
+    "zod",
+    "poc"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "resend": "^6.41.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
